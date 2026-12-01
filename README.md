@@ -1,77 +1,16 @@
-# Hi there 👋 I'm Vishal Goel
+### Vishal Goel
 
+Software Engineering Intern at [e6data](https://www.e6data.com), CS undergrad at BITS Pilani, Hyderabad.
 
-![Typing SVG](https://readme-typing-svg.herokuapp.com/?color=00F700&size=32&center=true&vCenter=true&width=1000&lines=Computer+Science+Student;C%2B%2B+%7C+DSA+%7C+Problem+Solving;Machine+Learning+Enthusiast;NLP+%26+Systems+Programming;Building+Scalable+Software)
+I like backend and distributed systems: the parts where nodes fail and the data still has to be right.
 
+**Projects**
 
+- [self-healing-distributed-cache](https://github.com/vishh911/self-healing-distributed-cache): sharded, replicated key-value cache in C++20 that recovers from node failures under load
+- [NEXUS-Supply-Chain-Engine](https://github.com/vishh911/NEXUS-Supply-Chain-Engine): supply chain forecasting and planning, team project, Smart India Hackathon 2025 national winner
+- [real-time-truck-routing-system](https://github.com/vishh911/real-time-truck-routing-system): multi-process scheduler in C with shared memory, semaphores and message queues
+- [Takeaway-Ordering-Platform](https://github.com/vishh911/Takeaway-Ordering-Platform): ordering backend in Java, JDBC and MySQL
 
----
+**Work with:** C/C++, Python, Java, SQL, FastAPI, Redis, React, Azure, Docker, Linux
 
-## 🚀 About Me
-
-🎓 Computer Science student passionate about
-
-* Systems Programming
-* Machine Learning & NLP
-* Backend Engineering
-* Distributed Systems
-* AI-driven Applications
-
-💡 I enjoy building scalable software systems, solving algorithmic problems, and working on projects involving C, C++, Python, Java, and AI technologies.
-
----
-
-## 🛠 Tech Stack
-
-### Languages
-
-![C](https://img.shields.io/badge/C-00599C?style=for-the-badge\&logo=c\&logoColor=white)
-![C++](https://img.shields.io/badge/C++-00599C?style=for-the-badge\&logo=cplusplus\&logoColor=white)
-![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge\&logo=openjdk\&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge\&logo=python\&logoColor=white)
-![SQL](https://img.shields.io/badge/SQL-336791?style=for-the-badge\&logo=postgresql\&logoColor=white)
-
----
-
-### Machine Learning & Analytics
-
-![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge\&logo=pytorch\&logoColor=white)
-![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=for-the-badge\&logo=tensorflow\&logoColor=white)
-![Scikit-Learn](https://img.shields.io/badge/ScikitLearn-F7931E?style=for-the-badge\&logo=scikitlearn\&logoColor=white)
-
----
-
-### Tools & Development
-
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge\&logo=git\&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge\&logo=github\&logoColor=white)
-![VS Code](https://img.shields.io/badge/VSCode-007ACC?style=for-the-badge\&logo=visualstudiocode\&logoColor=white)
-
----
-
-## 📈 Current Focus
-
-* Concurrent Systems Programming in C/C++
-* NLP & Machine Learning Pipelines
-* Backend & API Development
-* Optimization & Scalable Architectures
-* Open Source Learning
-
----
-
-## 🏆 Achievements
-
- * Smart India Hackathon 2025 — National Winner
- * Built AI-driven supply chain orchestration systems
- * Experience in scalable backend and systems engineering
-
----
-
-
-## 📫 Some Useful Links
-
-* LinkedIn: https://linkedin.com/in/vishalgoel063
-* LeetCode: https://leetcode.com/u/vishhal_04/
-```markdown
-
-
+[LinkedIn](https://linkedin.com/in/vishalgoel063) · [LeetCode](https://leetcode.com/u/vishhal_04/)
