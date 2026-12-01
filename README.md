@@ -11,6 +11,16 @@ I like backend and distributed systems: the parts where nodes fail and the data 
 - [real-time-truck-routing-system](https://github.com/vishh911/real-time-truck-routing-system): multi-process scheduler in C with shared memory, semaphores and message queues
 - [Takeaway-Ordering-Platform](https://github.com/vishh911/Takeaway-Ordering-Platform): ordering backend in Java, JDBC and MySQL
 
-**Work with:** C/C++, Python, Java, SQL, FastAPI, Redis, React, Azure, Docker, Linux
+![C](https://img.shields.io/badge/C-5C6BC0?style=flat-square&logo=c&logoColor=white)
+![C++](https://img.shields.io/badge/C%2B%2B-00599C?style=flat-square&logo=cplusplus&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white)
+![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
+![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white)
+![Redis](https://img.shields.io/badge/Redis-DC382D?style=flat-square&logo=redis&logoColor=white)
+![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=white)
+![Azure](https://img.shields.io/badge/Azure-0078D4?style=flat-square)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
+![Linux](https://img.shields.io/badge/Linux-333333?style=flat-square&logo=linux&logoColor=white)
 
 [LinkedIn](https://linkedin.com/in/vishalgoel063) · [LeetCode](https://leetcode.com/u/vishhal_04/)
