@@ -72,7 +72,6 @@
 
 * LinkedIn: https://linkedin.com/in/vishalgoel063
 * LeetCode: https://leetcode.com/u/vishhal_04/
-* Codeforces: https://codeforces.com/profile/tribalchief_122004
 ```markdown
 
 
